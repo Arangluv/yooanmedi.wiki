@@ -19,6 +19,9 @@ main
 |feat|기능 개발|기능 개발 후 develop 브랜치에 merge|
 |fix|버그 수정|버그 수정 후 develop 브랜치에 merge|
 
+단 간단한 텍스트 수정, 코드 포맷수정과 같은 일은 따로 새로운 branch를 만들고 작업하지 않고
+main에서 작업 후 chore type으로 push한다.
+
 <br><br>
 
 ## 흐름도
