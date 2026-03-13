@@ -69,7 +69,7 @@ main
 # 5. 기능이 충분히 쌓였다면 main으로 merge
 
 git checkout main
-git merge develop
+git merge develop -m "release: merge develop into main"
 ```
 
 
