@@ -8,7 +8,7 @@ main
     └── fix/password-validation
 ```
 
-<br><br>
+<br>
 
 ## 브랜치 역할
 
@@ -18,11 +18,28 @@ main
 |develop|개발 통합 브랜치|하위 작업브랜치를 이곳에 merge|
 |feat|기능 개발|기능 개발 후 develop 브랜치에 merge|
 |fix|버그 수정|버그 수정 후 develop 브랜치에 merge|
+|refactor|코드 퀄리티 개선|코드 퀄리티 개선 후 feat 혹은 develop 브랜치에 merge|
 
-단 간단한 텍스트 수정, 코드 포맷수정과 같은 일은 따로 새로운 branch를 만들고 작업하지 않고
+<br>
+
+## 컨벤션
+``
+git branch [타입]/[간단한 설명]
+``
+
+브랜치 생성 전 이슈번호가 존재한다면 다음과 같이 작성한다.
+
+``
+git branch [타입]/[issue number]-[간단한 설명]
+``
+
+<br>
+
+## 예외사항
+간단한 텍스트 수정, 코드 포맷수정과 같은 일은 따로 새로운 branch를 만들고 작업하지 않고
 main에서 작업 후 chore type으로 push한다.
 
-<br><br>
+<br>
 
 ## 흐름도
 
