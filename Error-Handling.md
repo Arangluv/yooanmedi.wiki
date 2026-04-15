@@ -1,5 +1,7 @@
 ### 클라이언트 진입점에서 try - catch를 사용합니다.
+
 코드의 관점에서 기능을 사용하기 위한 진입점은 `*.service.ts`에 정의된 구현체의 메서드들이지만
+
 클라이언트 관점에서의 진입점(end-point)은 `.api.ts`에 정의된 메서드들입니다.
 
 따라서 `*.service.ts` 구현체의 메서드 내부에서 try-catch를 사용하는것이 아닌 클라이언트 최초 진입점인 곳에 `try-catch`를 사용합니다.
@@ -45,5 +47,6 @@ export const normalizeError = (error: unknown): ErrorResponse => {
   }
 //..
 ```
-`normalizeError()`는 사용자에게 노출되면 안되는 민감한 에러메세지를 숨기고 사용자에 친숙한 에러메시지를 반환하며 <br/>
+`normalizeError()`는 사용자에게 노출되면 안되는 민감한 에러메세지를 숨기고 사용자에 친숙한 에러메시지를 반환하며
+
 `Logger`는 개발자가 문제를 빠르게 파악하기 위한 정보를 서버에 logging합니다.
