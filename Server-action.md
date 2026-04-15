@@ -57,7 +57,7 @@ export type ServerActionResult<TData = void> =
   | (TData extends void ? ServerActionSuccessWithoutData : ServerActionSuccessWithData<TData>);
 
 ```
-
+<br/>
 그리고 서버액션의 반환타입에 명시적으로 return 타입을 작성해야합니다.
 ```typescript
 export const registerTransaction = async (
@@ -69,4 +69,18 @@ export const registerTransaction = async (
     //...
   }
 };
+```
+
+<br/>
+
+서버액션이 data 필드를 가진 객체를 return 해야한다면 해당 data 타입은 구현 함수위에 작성해야합니다. (type은 장소가 아니다)
+```typescript
+export interface RegisterTransactionResponseDto {
+  authPageUrl: string;
+}
+
+export const registerTransaction = async (
+  dto: RegisterTransactionRequestDto,
+): Promise<ServerActionResult<RegisterTransactionResponseDto>> => {
+  try {
 ```
