@@ -6,4 +6,4 @@
 * [branch](https://github.com/Arangluv/yooanmedi/wiki/Branch)
 ### Dev
 * [에러처리](https://github.com/Arangluv/yooanmedi/wiki/Handle-Error)
-* [End Point](https://github.com/Arangluv/yooanmedi/wiki/Server-action)
+* [End Point](https://github.com/Arangluv/yooanmedi/wiki/End-Point)
