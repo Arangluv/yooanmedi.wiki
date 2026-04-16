@@ -7,3 +7,4 @@
 ### Dev
 * [Error Handling](https://github.com/Arangluv/yooanmedi/wiki/Error-Handling)
 * [End Point](https://github.com/Arangluv/yooanmedi/wiki/End-Point)
+* [Zod Schema](https://github.com/Arangluv/yooanmedi/wiki/Zod-Schema)
